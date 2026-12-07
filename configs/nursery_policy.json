@@ -1,0 +1,121 @@
+{
+  "policy_version": 1,
+  "effective_tag": "2026-winter-v1",
+  "recall": {
+    "rrf_k": 6,
+    "fusion_mode": "rrf",
+    "channel_weights": {
+      "bm25": 0.60,
+      "thermo_light": 0.22,
+      "shelf_affinity": 0.18
+    },
+    "top_k": 12
+  },
+  "ips_calibration": {
+    "propensity_eta": 0.65,
+    "min_propensity": 0.08,
+    "ips_blend_alpha": 0.35,
+    "temperature": 1.15,
+    "ood_energy_threshold": -2.20,
+    "min_top_prob": 0.08
+  },
+  "bench_quota": {
+    "default_total_flasks": 120,
+    "bench_weights": {
+      "BENCH_A_WARM": 0.45,
+      "BENCH_B_ACCLIM": 0.35,
+      "BENCH_C_ALPINE": 0.20
+    },
+    "bench_caps": {
+      "BENCH_A_WARM": 80,
+      "BENCH_B_ACCLIM": 60,
+      "BENCH_C_ALPINE": 45
+    }
+  },
+  "quarantine_and_frost_rules": [
+    {
+      "rule_id": "RULE_BASELINE_RELEASE",
+      "category": "BASELINE_RELEASE",
+      "priority": 10,
+      "region_pattern": "*",
+      "genus_pattern": "*",
+      "min_safe_temp_c": 4.0,
+      "hard_freeze_floor_c": -2.0,
+      "min_shelf_days": 7,
+      "allow_heated_pack": true,
+      "effective_from": "2026-01-01T00:00:00Z",
+      "effective_until": "2027-01-01T00:00:00Z",
+      "reason": "基线恒温泡沫箱出瓶放行条件"
+    },
+    {
+      "rule_id": "RULE_SHELF_SHORT",
+      "category": "EXPIRY_GUARD",
+      "priority": 50,
+      "region_pattern": "*",
+      "genus_pattern": "*",
+      "min_safe_temp_c": 4.0,
+      "hard_freeze_floor_c": -2.0,
+      "min_shelf_days": 10,
+      "allow_heated_pack": true,
+      "effective_from": "2026-01-01T00:00:00Z",
+      "effective_until": "2027-01-01T00:00:00Z",
+      "reason": "琼脂培养基剩余货架期不足 10 天锁仓滞留"
+    },
+    {
+      "rule_id": "RULE_NORTH_FROST_WAVE",
+      "category": "FROST_LOCKDOWN",
+      "priority": 70,
+      "region_pattern": "NORTH_COLD",
+      "genus_pattern": "Phalaenopsis",
+      "min_safe_temp_c": 10.0,
+      "hard_freeze_floor_c": 2.0,
+      "min_shelf_days": 10,
+      "allow_heated_pack": true,
+      "effective_from": "2026-11-15T00:00:00Z",
+      "effective_until": "2027-03-15T00:00:00Z",
+      "reason": "北方寒潮低温蝴蝶兰瓶苗冷链冻害锁仓阈值"
+    },
+    {
+      "rule_id": "RULE_CENTRAL_FROST_ALERT",
+      "category": "FROST_LOCKDOWN",
+      "priority": 70,
+      "region_pattern": "CENTRAL_BASIN",
+      "genus_pattern": "*",
+      "min_safe_temp_c": 5.0,
+      "hard_freeze_floor_c": -1.0,
+      "min_shelf_days": 10,
+      "allow_heated_pack": true,
+      "effective_from": "2026-12-01T00:00:00Z",
+      "effective_until": "2027-02-28T00:00:00Z",
+      "reason": "中部寒潮干冷大风跨省调拨低温保护"
+    },
+    {
+      "rule_id": "RULE_CYMBIDIUM_VIRUS_EMBARGO",
+      "category": "QUARANTINE_EMBARGO",
+      "priority": 100,
+      "region_pattern": "QUAR_ZONE_YN_WEST",
+      "genus_pattern": "Cymbidium",
+      "min_safe_temp_c": 0.0,
+      "hard_freeze_floor_c": -5.0,
+      "min_shelf_days": 7,
+      "allow_heated_pack": false,
+      "effective_from": "2026-10-01T00:00:00Z",
+      "effective_until": "2027-04-01T00:00:00Z",
+      "reason": "建兰花叶病毒疫区检疫禁运隔离"
+    },
+    {
+      "rule_id": "RULE_ERWINIA_QUARANTINE",
+      "category": "QUARANTINE_EMBARGO",
+      "priority": 100,
+      "region_pattern": "QUAR_ZONE_GD_SOUTH",
+      "genus_pattern": "Phalaenopsis",
+      "min_safe_temp_c": 8.0,
+      "hard_freeze_floor_c": 0.0,
+      "min_shelf_days": 7,
+      "allow_heated_pack": false,
+      "effective_from": "2026-11-01T00:00:00Z",
+      "effective_until": "2027-03-01T00:00:00Z",
+      "reason": "软腐病疫区瓶苗跨区检疫禁售"
+    }
+  ]
+}

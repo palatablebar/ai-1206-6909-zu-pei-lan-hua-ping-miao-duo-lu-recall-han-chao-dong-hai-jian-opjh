@@ -1,0 +1,15 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orchid_flask_recall"
+version = "0.1.0"
+description = "Orchid tissue-culture flask multi-channel recall with frost-wave and quarantine embargo dispatch arbitration"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

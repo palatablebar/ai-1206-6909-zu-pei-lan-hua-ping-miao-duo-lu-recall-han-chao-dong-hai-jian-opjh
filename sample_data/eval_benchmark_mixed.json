@@ -1,0 +1,47 @@
+{
+  "dataset_name": "orchid_recall_offline_eval_mixed",
+  "k": 5,
+  "queries": [
+    {
+      "query_id": "EVAL-NORMAL-01",
+      "predicted_ids": [
+        "LOT-PHAL-V3-F3-01",
+        "LOT-PHAL-RED-F3-02",
+        "LOT-PHAL-GOLD-F3-05",
+        "LOT-ONC-SHARRY-F3-09",
+        "LOT-PHAL-PINK-F2-04"
+      ],
+      "relevance_grades": {
+        "LOT-PHAL-V3-F3-01": 3.0,
+        "LOT-PHAL-RED-F3-02": 2.0,
+        "LOT-PHAL-GOLD-F3-05": 1.0
+      }
+    },
+    {
+      "query_id": "EVAL-EMPTY-RELEVANT-02",
+      "predicted_ids": [
+        "LOT-CYMB-SNOW-F3-06",
+        "LOT-DEND-NOB-F3-08"
+      ],
+      "relevance_grades": {}
+    },
+    {
+      "query_id": "EVAL-EMPTY-PRED-03",
+      "predicted_ids": [],
+      "relevance_grades": {
+        "LOT-PAPH-MAUD-F3-11": 2.0
+      }
+    }
+  ],
+  "interception_cases": [
+    {"lot_id": "LOT-PHAL-ERWIN-F3-03", "predicted_blocked": true, "actual_blocked": true},
+    {"lot_id": "LOT-CYMB-VIRUS-F3-07", "predicted_blocked": true, "actual_blocked": true},
+    {"lot_id": "LOT-PHAL-V3-F3-01", "predicted_blocked": false, "actual_blocked": false},
+    {"lot_id": "LOT-DEND-NOB-F3-08", "predicted_blocked": false, "actual_blocked": false}
+  ],
+  "all_negative_interception_bucket": [
+    {"lot_id": "LOT-PHAL-V3-F3-01", "predicted_blocked": false, "actual_blocked": false},
+    {"lot_id": "LOT-CYMB-SNOW-F3-06", "predicted_blocked": false, "actual_blocked": false},
+    {"lot_id": "LOT-PAPH-MAUD-F3-11", "predicted_blocked": false, "actual_blocked": false}
+  ]
+}

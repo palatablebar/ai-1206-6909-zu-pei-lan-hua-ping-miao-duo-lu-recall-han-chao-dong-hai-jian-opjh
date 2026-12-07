@@ -1,0 +1,93 @@
+{
+  "dataset_name": "frost_and_quarantine_dirty_rules",
+  "rules_shuffled": [
+    {
+      "rule_id": "RULE_BASELINE_RELEASE",
+      "category": "BASELINE_RELEASE",
+      "priority": 10,
+      "region_pattern": "*",
+      "genus_pattern": "*",
+      "min_safe_temp_c": 4.0,
+      "hard_freeze_floor_c": -2.0,
+      "min_shelf_days": 7,
+      "allow_heated_pack": true,
+      "effective_from": "2026-01-01T00:00:00Z",
+      "effective_until": "2027-01-01T00:00:00Z",
+      "reason": "基线放行规则"
+    },
+    {
+      "rule_id": "RULE_NORTH_FROST_WAVE",
+      "category": "FROST_LOCKDOWN",
+      "priority": 70,
+      "region_pattern": "NORTH_COLD",
+      "genus_pattern": "Phalaenopsis",
+      "min_safe_temp_c": 10.0,
+      "hard_freeze_floor_c": 2.0,
+      "min_shelf_days": 10,
+      "allow_heated_pack": true,
+      "effective_from": "2026-11-15T00:00:00Z",
+      "effective_until": "2027-03-15T00:00:00Z",
+      "reason": "北方寒潮蝴蝶兰冻害保护"
+    },
+    {
+      "rule_id": "RULE_ERWINIA_QUARANTINE",
+      "category": "QUARANTINE_EMBARGO",
+      "priority": 100,
+      "region_pattern": "QUAR_ZONE_GD_SOUTH",
+      "genus_pattern": "Phalaenopsis",
+      "min_safe_temp_c": 8.0,
+      "hard_freeze_floor_c": 0.0,
+      "min_shelf_days": 7,
+      "allow_heated_pack": false,
+      "effective_from": "2026-11-01T00:00:00Z",
+      "effective_until": "2027-03-01T00:00:00Z",
+      "reason": "软腐病疫区检疫禁运"
+    },
+    {
+      "rule_id": "RULE_CYMBIDIUM_VIRUS_EMBARGO",
+      "category": "QUARANTINE_EMBARGO",
+      "priority": 100,
+      "region_pattern": "QUAR_ZONE_YN_WEST",
+      "genus_pattern": "Cymbidium",
+      "min_safe_temp_c": 0.0,
+      "hard_freeze_floor_c": -5.0,
+      "min_shelf_days": 7,
+      "allow_heated_pack": false,
+      "effective_from": "2026-10-01T00:00:00Z",
+      "effective_until": "2027-04-01T00:00:00Z",
+      "reason": "花叶病毒疫区禁运"
+    }
+  ],
+  "conflict_candidates": [
+    {
+      "lot_id": "LOT-PHAL-ERWIN-F3-03",
+      "genus": "Phalaenopsis",
+      "origin_region": "QUAR_ZONE_GD_SOUTH",
+      "destination_region": "NORTH_COLD",
+      "forecast_temp_c": 0.0,
+      "shelf_days_left": 24,
+      "heated_pack": true,
+      "check_time_utc": "2026-12-05T12:00:00Z"
+    },
+    {
+      "lot_id": "LOT-PHAL-V3-F3-01",
+      "genus": "Phalaenopsis",
+      "origin_region": "SOUTH_WARM",
+      "destination_region": "NORTH_COLD",
+      "forecast_temp_c": 5.0,
+      "shelf_days_left": 28,
+      "heated_pack": true,
+      "check_time_utc": "2026-12-05T12:00:00Z"
+    },
+    {
+      "lot_id": "LOT-CATT-GOLD-F2-10",
+      "genus": "Cattleya",
+      "origin_region": "SOUTH_WARM",
+      "destination_region": "EAST_COAST",
+      "forecast_temp_c": 16.0,
+      "shelf_days_left": 6,
+      "heated_pack": false,
+      "check_time_utc": "2026-12-05T12:00:00Z"
+    }
+  ]
+}

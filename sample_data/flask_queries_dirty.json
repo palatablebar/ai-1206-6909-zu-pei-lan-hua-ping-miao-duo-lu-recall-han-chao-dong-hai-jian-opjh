@@ -1,0 +1,65 @@
+{
+  "dataset_name": "nursery_buyer_queries_dirty_202612",
+  "queries": [
+    {
+      "query_id": "Q-001",
+      "raw_text": "\ufeffＶ３　白花　蝴蝶兰　Ｆ３　１／２ＭＳ\u200b",
+      "destination_region": "EAST_COAST",
+      "forecast_temp_c": 14.0,
+      "requested_flasks": 30,
+      "target_shelf_days": 14,
+      "heated_pack": true,
+      "timestamp_utc": "2026-12-05T08:30:00Z"
+    },
+    {
+      "query_id": "Q-002",
+      "raw_text": "大辣椒　紫红　蝴蝶兰　出瓶苗",
+      "destination_region": "NORTH_COLD",
+      "forecast_temp_c": 1.5,
+      "requested_flasks": 40,
+      "target_shelf_days": 15,
+      "heated_pack": false,
+      "timestamp_utc": "2026-12-05T09:15:00Z"
+    },
+    {
+      "query_id": "Q-003",
+      "raw_text": "红贵妃 大花蕙兰 ＭＳ 炼苗瓶",
+      "destination_region": "QUAR_ZONE_YN_WEST",
+      "forecast_temp_c": 12.0,
+      "requested_flasks": 25,
+      "target_shelf_days": 14,
+      "heated_pack": true,
+      "timestamp_utc": "2026-12-05T10:00:00Z"
+    },
+    {
+      "query_id": "Q-004",
+      "raw_text": "   ",
+      "destination_region": "SOUTH_WARM",
+      "forecast_temp_c": 22.0,
+      "requested_flasks": 10,
+      "target_shelf_days": 14,
+      "heated_pack": false,
+      "timestamp_utc": "2026-12-05T11:20:00Z"
+    },
+    {
+      "query_id": "Q-005",
+      "raw_text": "不锈钢保温杯 ５００ｍｌ 户外露营",
+      "destination_region": "EAST_COAST",
+      "forecast_temp_c": 15.0,
+      "requested_flasks": 20,
+      "target_shelf_days": 14,
+      "heated_pack": false,
+      "timestamp_utc": "2026-12-05T12:40:00Z"
+    },
+    {
+      "query_id": "Q-006",
+      "raw_text": "黄花 黄金甲 蝴蝶兰 花宝",
+      "destination_region": "CENTRAL_BASIN",
+      "forecast_temp_c": 3.5,
+      "requested_flasks": 36,
+      "target_shelf_days": 12,
+      "heated_pack": true,
+      "timestamp_utc": "2026-12-05T14:05:00Z"
+    }
+  ]
+}
